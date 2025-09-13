@@ -73,6 +73,10 @@ section::before{
     align-items: center;
 }
 
+.about-exp-item-detail{
+    display: none;
+}
+
 @keyframes upDown{
     0%{
         transform: translateY(0);

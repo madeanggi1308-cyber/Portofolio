@@ -1,15 +1,15 @@
 function toggleDetail(e) {
-    const target= $(e.target)
+    const target= $(e.Target)
 
     if($(target).hasClass("active")) {
-        $(target).html("more info").removeclass("active")
+        $(target).html("more info").removeClass("active")
     } else {
-        $(target).html("Less info").addclass("active")
+        $(target).html("Less info").addClass("active")
     }
 
-    $(target).html("less info").addclass("active")
+    $(target).html("less info").addClass("active")
 
-    const item=$(target).parents("abaut-exp-item")
+    const item=$(target).parents(".abaout-exp-item")
     const detail=item.children(".about-exp-item-detail")
 
     $(detail).slideToggle()
