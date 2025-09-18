@@ -38,7 +38,7 @@ section::before{
     font-size: 48px;
 }
 
-#home img{
+#home .img{
     width: 50%;
 }
 
