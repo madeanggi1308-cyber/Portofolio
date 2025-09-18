@@ -38,6 +38,10 @@ section::before{
     font-size: 48px;
 }
 
+#home img{
+    width: 50%;
+}
+
 #home .arrow{
     display: grid;
     align-items: center;
@@ -57,10 +61,6 @@ section::before{
 
 .about::before{
     content: "About";
-}
-
-.about{
-    margin-left: 100px;
 }
 
 .about-exp-item{
@@ -153,6 +153,19 @@ section::before{
 
 .form label{
     font-weight: 600;
+}
+
+@media only screen and (max-width: 768px) {
+    section::before{
+        left: -10px;
+        font-size: 64px;
+    }
+}
+
+@media only screen and (max-width: 576px) {
+    .home-img{
+        width: 100%;
+    }
 }
 
 @keyframes upDown{
