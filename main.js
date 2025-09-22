@@ -35,3 +35,18 @@ function onFormSubmit(e){
     }
 
 }
+
+$(document).ready(function() {
+    // Load preferensi
+    if (localStorage.getItem("darkMode") === "true") {
+        $("body").addClass("dark");
+        $(".toggle-btn").text("☀️");
+    }
+
+    // Event handler
+    $(".toggle-btn").on("click", function() {
+        $("body").toggleClass("dark");
+        localStorage.setItem("darkMode", $("body").hasClass("dark"));
+        $(this).text($("body").hasClass("dark") ? "☀️" : "🌙");
+    });
+});

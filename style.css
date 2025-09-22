@@ -3,6 +3,45 @@ section{
     position: relative;
 }
 
+:root {
+    --bg-light: #ffffff;
+    --bg-dark: #1e1e1e;
+    --text-light: #000000;
+    --text-dark: #ffffff;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-light);
+    font-family: Arial, sans-serif;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+body.dark {
+    background-color: var(--bg-dark);
+    color: var(--text-dark);
+}
+
+.toggle-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    outline: none;
+    transition: transform 0.3s ease;
+}
+
+.toggle-btn:hover {
+    transform: rotate(20deg);
+}
+
+.animated {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
 section::before{
     z-index: -1;
     content: "";
@@ -110,8 +149,6 @@ section::before{
     font-weight: 500;
     font-size: 26px;
     background-color: rgba(0, 0, 0, 0.5)
-    
-    
 }
 
 #work-1{
@@ -180,4 +217,15 @@ section::before{
     }
     }
 
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
 
+    
